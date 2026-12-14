@@ -1,0 +1,2 @@
+period,year,quarter,reported_sales_volume,production,source_url,official_sales_label,source_page,production_sales_gap,production_to_sales_ratio,sales_yoy_pct,production_yoy_pct,sales_qoq_pct,production_qoq_pct,iqr_lower_fence,iqr_upper_fence,iqr_flag
+2024-Q4,2024,4,520140,428456,https://group.mercedes-benz.com/dokumente/investoren/berichte/geschaeftsberichte/mercedes-benz/mercedes-benz-factsheet-q4-2024.pdf,Unit sales,19,-91684,0.8237320721344253,1.143783859463543,-7.073949404865187,3.2898904428950715,-17.82853263318994,-82580.625,105524.375,True

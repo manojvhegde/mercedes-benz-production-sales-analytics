@@ -1,0 +1,5 @@
+year,quarter_sales_sum,quarter_production_sum,reported_sales_volume,production,sales_difference,production_difference,sales_match,production_match
+2022,2040719,2085965,2040719,2085965,0,0,True,True
+2023,2044051,2039462,2044051,2039462,0,0,True,True
+2024,1983403,1968885,1983403,1968885,0,0,True,True
+2025,1801291,1801542,1801291,1801542,0,0,True,True
